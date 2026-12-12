@@ -1,6 +1,6 @@
 module cert-manager-webhook-active24cz
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/cert-manager/cert-manager v1.21.3
